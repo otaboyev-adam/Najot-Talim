@@ -1,0 +1,44 @@
+Sales Returns Report - FY 2024-2026,,,,,,,,
+,,,,,,,,
+Return_ID,Transaction_ID,Date,Product_Category,Product_Name,Quantity,Return_Amount,Reason,Status
+RET001,TXN003,02/15/2024,Home & Garden,Coffee Maker,1,89.99,Defective,Approved
+RET002,TXN005,2024/02/28,ELECTRONICS,Smartphone,1,650.00,Wrong Item,approved
+RET003,TXN007,18-03-2024,Beauty,Face Cream,3,135.00,Not as Described,Approved
+RET004,TXN010,03/30/2024,CLOTHING,Summer Dress,2,190.00,defective,Pending
+RET005,TXN013,04/20/2024,Electronics,Headphones,1,200.00,Damaged in Transit,Approved
+RET006,TXN015,2024/05/05,Clothing,Leather Bag,1,220.00,Not as Described,approved
+RET007,TXN016,12-05-2024,Home & Garden,Vacuum Cleaner,1,-180.00,Defective,Approved
+RET008,TXN019,06/02/2024,CLOTHING,T-Shirt,5,175.00,Wrong Item,Pending
+RET009,TXN021,2024/06/20,Electronics,Laptop,1,850.00,Defective,Approved
+RET010,TXN025,07/18/2024,ELECTRONICS,Tablet,1,450.00,changed mind,approved
+,,,,,,,,
+RET011,TXN027,2024/08/01,Clothing,Jeans,3,225.00,Not as Described,Approved
+RET012,TXN028,08-08-2024,Home & Garden,Coffee Maker,1,-89.99,Defective,Pending
+RET013,TXN030,08/15/2024,Beauty,Face Cream,2,90.00,Wrong Item,Approved
+RET014,TXN031,2024/09/03,ELECTRONICS,Smartphone,1,650.00,Defective,approved
+RET015,TXN033,17-09-2024,Clothing,Summer Dress,2,-190.00,damaged in transit,Approved
+RET016,TXN036,10/01/2024,Beauty,Perfume,1,85.00,Not as Described,Pending
+RET017,TXN037,2024/10/14,SPORTS,Tennis Racket,1,150.00,Defective,Approved
+RET018,TXN040,22-10-2024,Home & Garden,Vacuum Cleaner,1,180.00,Wrong Item,approved
+RET019,TXN042,11/10/2024,ELECTRONICS,Laptop,1,850.00,Defective,Approved
+RET020,TXN044,2024/11/28,CLOTHING,T-Shirt,4,140.00,Not as Described,Pending
+RET021,TXN047,12/20/2024,Beauty,Sunscreen,5,125.00,changed mind,Approved
+RET022,TXN050,01/22/2025,ELECTRONICS,Smartphone,1,650.00,Defective,approved
+RET023,TXN052,2025/02/10,Beauty,Face Cream,2,-90.00,Wrong Item,Approved
+RET024,TXN054,18-02-2025,Electronics,Headphones,1,200.00,Damaged in Transit,Pending
+RET025,TXN057,03/15/2025,Home & Garden,Blender,1,65.00,defective,Approved
+RET026,TXN060,2025/04/05,Clothing,Summer Dress,2,190.00,Not as Described,approved
+RET027,TXN063,20-04-2025,Clothing,Leather Bag,1,220.00,Defective,Approved
+RET028,TXN066,05/18/2025,Electronics,Tablet,1,-450.00,Wrong Item,Pending
+RET029,TXN070,2025/06/25,ELECTRONICS,Laptop,1,850.00,Defective,Approved
+RET030,TXN073,10-07-2025,ELECTRONICS,Smartphone,1,650.00,changed mind,approved
+RET031,TXN076,07/30/2025,Clothing,Jeans,3,225.00,Not as Described,Approved
+RET032,TXN079,2025/09/02,Clothing,Summer Dress,2,190.00,damaged in transit,Pending
+RET033,TXN083,22-09-2025,CLOTHING,Leather Bag,1,-220.00,Defective,Approved
+RET034,TXN086,10/18/2025,ELECTRONICS,Tablet,1,450.00,Wrong Item,approved
+RET035,TXN090,2025/11/20,Electronics,Laptop,1,850.00,Defective,Approved
+RET036,TXN094,12/15/2025,Electronics,Smartphone,1,650.00,Not as Described,Pending
+RET037,TXN098,01/25/2026,Clothing,Jeans,2,150.00,defective,Approved
+RET038,TXN101,2026/02/18,ELECTRONICS,Laptop,1,850.00,Defective,approved
+RET039,TXN105,15-03-2026,Electronics,Smartwatch,1,-320.00,Wrong Item,Approved
+RET040,TXN108,04/10/2026,BEAUTY,Perfume,2,170.00,Not as Described,Pending

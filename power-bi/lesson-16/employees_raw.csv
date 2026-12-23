@@ -1,0 +1,15 @@
+Employee_ID,Full_Name,Region,Hire_Date,Monthly_Salary,Email,Department
+EMP001,John Smith,North,03/15/2019,4500,john.smith@company.com,Sales
+EMP002,Maria Garcia,South,2020.07.22,"3,800",maria.garcia@company.com,Sales
+EMP003,David Lee,East,09-11-2018,4200,david.lee@company.com,Sales
+EMP004,Sarah Johnson,West,04/30/2021,"4,000",sarah.johnson@company.com,Sales
+EMP005,Alex Kim,North,2021.03.14,3950,alex.kim@company.com,Sales
+EMP006,Linda Brown,South,12-06-2019,"5,200",linda.brown@company.com,Management
+EMP007,Carlos Rivera,East,07/18/2022,3600,carlos.rivera@company.com,Warehouse
+EMP008,Nina Patel,West,2022.11.01,"3,750",nina.patel@company.com,Warehouse
+,,,,,,
+EMP009,Tom Walker,North,05-04-2023,3500,tom.walker@company.com,Sales
+EMP002,Maria Garcia,South,2020.07.22,"3,800",maria.garcia@company.com,Sales
+EMP010,Anna White,East,08/25/2023,"3,400",anna.white@company.com,
+EMP011,James Black,West,2019.02.17,4800,james.black@company.com,Finance
+EMP012,Sofia Chen,North,14-09-2020,"4,100",sofia.chen@company.com,Finance

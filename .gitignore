@@ -1,0 +1,19 @@
+# Environments and caches
+.venv/
+venv/
+env/
+*_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+tempCodeRunnerFile.py
+
+# Nested standalone git repo (tracked in otaboyev-adam/smartup-etl)
+projects/smartup-etl/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

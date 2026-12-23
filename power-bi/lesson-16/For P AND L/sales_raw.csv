@@ -1,0 +1,113 @@
+Transaction_ID,Date,Region,Salesperson,Product_Category,Product_Name,Quantity,Unit_Price,Total_Amount,Currency
+TXN001,01/05/2024,North,John Smith,Electronics,Laptop,2,850.00,1700.00,USD
+TXN002,2024.01.12,South,Maria Garcia,Clothing,Winter Jacket,5,120.00,600.00,USD
+TXN003,18-01-2024,East,David Lee,Home & Garden,Coffee Maker,4,89.99,359.96,USD
+TXN004,01/25/2024,West,Sarah Johnson,Sports,Running Shoes,6,110.00,660.00,USD
+TXN005,2024.02.03,North,John Smith,ELECTRONICS,Smartphone,3,650.00,$1950.00,USD
+TXN006,14-02-2024,South, Maria Garcia,Clothing ,Jeans,10,75.00,750.00,USD
+TXN007,02/20/2024,East,David Lee,Beauty,Face Cream,15,45.00,675.00,usd
+TXN008,2024.02.28,West,Sarah Johnson,Sports,Yoga Mat,12,40.00,480.00,USD
+TXN009,07-03-2024,North,John Smith,Electronics,Tablet,4,450.00,1800.00,USD
+TXN010,03/15/2024,South,Maria Garcia,CLOTHING,Summer Dress,8,95.00,$760.00,USD
+TXN011,2024.03.22,East,David Lee,Home & Garden,Blender,7,65.00,455.00,USD
+TXN012,29-03-2024,West,Sarah Johnson,Beauty,Perfume,9,85.00,765.00,USD
+TXN013,04/06/2024,North,Alex Kim,electronics,Headphones,11,200.00,2200.00,usd
+TXN014,2024.04.14,South,Maria Garcia,Sports,Tennis Racket,6,150.00,900.00,USD
+TXN015,20-04-2024,East,David Lee,Clothing,Leather Bag,5,220.00,1100.00,USD
+TXN016,04/27/2024,West,Sarah Johnson,Home & Garden,Vacuum Cleaner,3,180.00,540.00,USD
+TXN017,05/04/2024,North,Alex Kim,Electronics,Smartwatch,7,320.00,$2240.00,USD
+TXN018,2024.05.11,South,Maria Garcia,Beauty,Shampoo,25,18.00,450.00,USD
+TXN019,18-05-2024,East, David Lee,Clothing,T-Shirt,30,35.00,1050.00,USD
+TXN020,05/28/2024,West,Sarah Johnson,Sports,Gym Bag,14,85.00,1190.00,usd
+TXN021,06/05/2024,North,John Smith,Electronics,Laptop,3,850.00,2550.00,USD
+TXN022,2024.06.12,South,Maria Garcia,Home & Garden,Garden Tools Set,8,110.00,880.00,USD
+TXN023,19-06-2024,East,David Lee,Beauty,Sunscreen,40,25.00,1000.00,USD
+TXN024,06/26/2024,West,Sarah Johnson,Clothing,Winter Jacket,6,120.00,,USD
+TXN025,07/03/2024,North,Alex Kim,ELECTRONICS,Tablet,5,450.00,$2250.00,USD
+TXN026,2024.07.10,South,Maria Garcia,Sports,Running Shoes,9,110.00,990.00,USD
+TXN027,17-07-2024,East,David Lee,Clothing,Jeans,15,75.00,1125.00,usd
+TXN028,07/24/2024,West,Sarah Johnson,Home & Garden,Coffee Maker,6,89.99,539.94,USD
+TXN029,08/01/2024,North,John Smith,Beauty,Face Cream,20,45.00,900.00,USD
+TXN030,08/01/2024,North,John Smith,Beauty,Face Cream,20,45.00,900.00,USD
+TXN031,2024.08.14,South,Maria Garcia,electronics ,Smartphone,4,650.00,$2600.00,USD
+TXN032,21-08-2024,East,David Lee,Sports,Yoga Mat,18,40.00,720.00,USD
+TXN033,08/29/2024,West,Sarah Johnson,Clothing,Summer Dress,10,95.00,950.00,USD
+TXN034,09/05/2024,North,Alex Kim,Electronics,Headphones,12,200.00,2400.00,usd
+TXN035,2024.09.13,South, Maria Garcia,Home & Garden,Blender,9,65.00,585.00,USD
+TXN036,20-09-2024,East,David Lee,Beauty,Perfume,8,85.00,680.00,USD
+TXN037,09/27/2024,West,Sarah Johnson,SPORTS,Tennis Racket,7,150.00,$1050.00,USD
+TXN038,10/04/2024,North,John Smith,Electronics,Smartwatch,6,320.00,1920.00,USD
+TXN039,2024.10.11,South,Maria Garcia,Clothing,Leather Bag,4,220.00,880.00,USD
+TXN040,18-10-2024,East,David Lee,Home & Garden,Vacuum Cleaner,2,180.00,360.00,usd
+TXN041,10/28/2024,West,Sarah Johnson,Beauty,Shampoo,35,18.00,630.00,USD
+TXN042,11/05/2024,North,Alex Kim,ELECTRONICS,Laptop,2,850.00,$1700.00,USD
+TXN043,2024.11.14,South,Maria Garcia,Sports,Gym Bag,11,85.00,935.00,USD
+TXN044,21-11-2024,East,David Lee,Clothing ,T-Shirt,25,35.00,875.00,USD
+TXN045,11/29/2024,West,Sarah Johnson,Home & Garden,Garden Tools Set,5,110.00,550.00,USD
+TXN046,12/06/2024,North,John Smith,Electronics,Tablet,8,450.00,3600.00,usd
+TXN047,2024.12.13,South,Maria Garcia,Beauty,Sunscreen,30,25.00,750.00,USD
+TXN048,20-12-2024,East,David Lee,Sports,Running Shoes,10,110.00,1100.00,USD
+TXN049,01/08/2025,West,Sarah Johnson,Clothing,Winter Jacket,7,120.00,$840.00,USD
+TXN050,2025.01.15,North,Alex Kim,ELECTRONICS,Smartphone,5,650.00,3250.00,USD
+TXN051,22-01-2025,South,Maria Garcia,Home & Garden,Coffee Maker,8,89.99,719.92,USD
+TXN052,01/29/2025,East,David Lee,Beauty,Face Cream,18,45.00,810.00,usd
+TXN053,02/05/2025,West,Sarah Johnson,Sports,Yoga Mat,14,40.00,560.00,USD
+TXN054,2025.02.12,North,John Smith,electronics,Headphones,10,200.00,$2000.00,USD
+TXN055,19-02-2025,South,Maria Garcia,Clothing,Jeans,20,75.00,1500.00,USD
+TXN056,02/26/2025,East,David Lee,Electronics,Laptop,3,850.00,2550.00,USD
+TXN057,03/05/2025,West,Sarah Johnson,Home & Garden,Blender,11,65.00,715.00,usd
+TXN058,2025.03.12,North,Alex Kim,SPORTS,Tennis Racket,8,150.00,1200.00,USD
+TXN059,19-03-2025,South,Maria Garcia,Beauty,Perfume,10,85.00,850.00,USD
+TXN060,03/27/2025,East,David Lee,Clothing,Summer Dress,12,95.00,$1140.00,USD
+TXN061,04/03/2025,West,Sarah Johnson,Electronics,Smartwatch,9,320.00,2880.00,USD
+TXN062,2025.04.11,North,John Smith,Home & Garden,Vacuum Cleaner,4,180.00,720.00,usd
+TXN063,18-04-2025,South, Maria Garcia,Clothing,Leather Bag,6,220.00,1320.00,USD
+TXN064,04/25/2025,East,David Lee,Sports,Gym Bag,16,85.00,1360.00,USD
+TXN065,05/02/2025,West,Sarah Johnson,BEAUTY,Shampoo,40,18.00,$720.00,USD
+TXN066,2025.05.09,North,Alex Kim,Electronics,Tablet,6,450.00,2700.00,USD
+TXN067,16-05-2025,South,Maria Garcia,Clothing ,T-Shirt,35,35.00,1225.00,usd
+TXN068,05/30/2025,East,David Lee,Home & Garden,Garden Tools Set,7,110.00,770.00,USD
+TXN069,06/06/2025,West,Sarah Johnson,Sports,Running Shoes,11,110.00,1210.00,USD
+TXN070,2025.06.13,North,John Smith,Electronics,Laptop,4,850.00,$3400.00,USD
+TXN071,20-06-2025,South,Maria Garcia,Beauty,Sunscreen,50,25.00,1250.00,USD
+TXN072,06/27/2025,East,David Lee,Clothing,Winter Jacket,8,120.00,960.00,usd
+TXN073,07/04/2025,West,Sarah Johnson,ELECTRONICS,Smartphone,6,650.00,3900.00,USD
+TXN074,2025.07.11,North,Alex Kim,Home & Garden,Coffee Maker,9,89.99,809.91,USD
+TXN075,18-07-2025,South,Maria Garcia,Sports,Yoga Mat,20,40.00,$800.00,USD
+TXN076,07/28/2025,East,David Lee,Clothing,Jeans,18,75.00,1350.00,USD
+TXN077,08/04/2025,West,Sarah Johnson,Beauty,Face Cream,22,45.00,990.00,usd
+TXN078,2025.08.11,North,John Smith,electronics ,Headphones,13,200.00,2600.00,USD
+TXN079,18-08-2025,South,Maria Garcia,Clothing,Summer Dress,14,95.00,$1330.00,USD
+TXN080,08/29/2025,East,David Lee,Sports,Tennis Racket,9,150.00,1350.00,USD
+TXN081,09/05/2025,West,Sarah Johnson,Electronics,Smartwatch,10,320.00,3200.00,usd
+TXN082,2025.09.12,North,Alex Kim,Home & Garden,Blender,12,65.00,780.00,USD
+TXN083,19-09-2025,South,Maria Garcia,CLOTHING,Leather Bag,7,220.00,1540.00,USD
+TXN084,09/26/2025,East,David Lee,Beauty,Perfume,11,85.00,935.00,USD
+TXN085,10/03/2025,West,Sarah Johnson,Sports,Gym Bag,17,85.00,$1445.00,USD
+TXN086,2025.10.10,North,John Smith,ELECTRONICS,Tablet,7,450.00,3150.00,usd
+TXN087,17-10-2025,South,Maria Garcia,Clothing ,T-Shirt,40,35.00,1400.00,USD
+TXN088,10/31/2025,East,David Lee,Home & Garden,Vacuum Cleaner,5,180.00,900.00,USD
+TXN089,11/07/2025,West,Sarah Johnson,Beauty,Shampoo,45,18.00,810.00,USD
+TXN090,2025.11.14,North,Alex Kim,Electronics,Laptop,5,850.00,$4250.00,USD
+TXN091,21-11-2025,South,Maria Garcia,Sports,Running Shoes,13,110.00,1430.00,usd
+TXN092,11/28/2025,East,David Lee,Clothing,Winter Jacket,9,120.00,1080.00,USD
+TXN093,12/05/2025,West,Sarah Johnson,Home & Garden,Garden Tools Set,8,110.00,880.00,USD
+TXN094,2025.12.12,North,John Smith,electronics,Smartphone,7,650.00,4550.00,USD
+TXN095,19-12-2025,South,Maria Garcia,Beauty,Sunscreen,55,25.00,$1375.00,USD
+TXN096,12/29/2025,East,David Lee,SPORTS,Yoga Mat,22,40.00,880.00,usd
+TXN097,01/06/2026,West,Sarah Johnson,Electronics,Headphones,14,200.00,2800.00,USD
+TXN098,2026.01.15,North,Alex Kim,Clothing,Jeans,22,75.00,$1650.00,USD
+TXN099,22-01-2026,South,Maria Garcia,Home & Garden,Coffee Maker,10,89.99,899.90,usd
+TXN100,01/30/2026,East,David Lee,Sports,Tennis Racket,10,150.00,1500.00,USD
+TXN101,02/06/2026,West,Sarah Johnson,ELECTRONICS,Laptop,4,850.00,3400.00,USD
+TXN102,2026.02.13,North,John Smith,Beauty,Face Cream,25,45.00,$1125.00,USD
+TXN103,20-02-2026,South,Maria Garcia,Clothing ,Summer Dress,16,95.00,1520.00,usd
+TXN104,02/27/2026,East,David Lee,Sports,Gym Bag,19,85.00,1615.00,USD
+TXN105,03/06/2026,West,Sarah Johnson,electronics,Smartwatch,11,320.00,3520.00,USD
+TXN106,2026.03.13,North,Alex Kim,Home & Garden,Blender,13,65.00,$845.00,USD
+TXN107,20-03-2026,South,Maria Garcia,Clothing,Leather Bag,8,220.00,1760.00,usd
+TXN108,03/27/2026,East,David Lee,BEAUTY,Perfume,12,85.00,1020.00,USD
+TXN109,04/04/2026,West,Sarah Johnson,Sports,Running Shoes,15,110.00,1650.00,USD
+TXN110,2026.04.11,North,John Smith,Electronics,Tablet,9,450.00,$4050.00,USD
+TXN111,18-04-2026,South,Maria Garcia,Clothing,T-Shirt,45,35.00,1575.00,usd
+TXN112,04/25/2026,East,David Lee,Home & Garden,Vacuum Cleaner,6,180.00,1080.00,USD

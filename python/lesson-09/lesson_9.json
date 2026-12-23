@@ -1,0 +1,8 @@
+{
+  "company": "IT Park",
+  "employees": [
+    {"id": 1, "name": "Ali", "position": "Analyst"},
+    {"id": 2, "name": "Vali", "position": "Developer"}, 
+   {"id": 3, "name": "Kamron", "position": "Analyst"}
+  ]
+}

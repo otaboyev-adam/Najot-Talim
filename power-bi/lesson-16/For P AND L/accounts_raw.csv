@@ -1,0 +1,16 @@
+Account_Code,Account_Name,PL_Category,PL_Line
+1001, Electronics,Revenue,Product Revenue
+1002,Clothing ,Revenue,Product Revenue
+1003,Home & Garden,Revenue,Product Revenue
+1004,Sports,Revenue,Product Revenue
+1005,Beauty,Revenue,Product Revenue
+2001,Electronics COGS,COGS,Cost of Goods Sold
+2002,Clothing COGS,cogs,Cost of Goods Sold
+2003,Home & Garden COGS,COGS,Cost of Goods Sold
+2004,Sports COGS,COGS,Cost of Goods Sold
+2005, Beauty COGS,COGS,Cost of Goods Sold
+,Salaries,Operating Expenses,Personnel Costs
+3002,Rent,operating expenses,Facility Costs
+3003,Marketing,Operating Expenses,Sales & Marketing
+3004,Utilities,Operating Expenses,Facility Costs
+3005,Depreciation,Operating Expenses,Depreciation & Amortization

@@ -1,0 +1,141 @@
+Period,Expense_Category,Description,Amount,Department
+January 2024,Salaries,Monthly staff salaries,9500.00,Operations
+January 2024,Rent,Office and warehouse rent,2500.00,Administration
+January 2024,Marketing,Digital advertising campaigns,1800.00,Sales
+January 2024,Utilities ,Electricity and internet,650.00,Administration
+January 2024,Depreciation,Equipment depreciation,600.00,Finance
+02/2024,Salary,Monthly staff salaries,9500.00,Operations
+02/2024,Rent,Office and warehouse rent,2500.00,Administration
+02/2024,Marketing,Social media campaigns,2100.00,Sales
+02/2024,Utilities,Electricity and internet,580.00,Administration
+02/2024,Depreciation,Equipment depreciation,600.00,Finance
+2024-03,Salaries,Monthly staff salaries,9800.00,Operations
+2024-03,Rent,Office and warehouse rent,2500.00,Administration
+2024-03,MARKETING,Trade show participation,2400.00,Sales
+2024-03,Utilities,Electricity and internet,620.00,Administration
+2024-03,Depreciation,Equipment depreciation,600.00,Finance
+April 2024,Salaries,Monthly staff salaries,9800.00,Operations
+April 2024,Rent,Office and warehouse rent,2500.00,Administration
+April 2024,Marketing,Email campaigns,1900.00,Sales
+April 2024,Utilities ,Electricity and internet,590.00,Administration
+April 2024,Depreciation,Equipment depreciation,600.00,Finance
+05/2024,Salaries,Monthly staff salaries,10000.00,Operations
+05/2024,Rent,Office and warehouse rent,2500.00,Administration
+05/2024,MARKETING,Influencer partnerships,2800.00,Sales
+05/2024,Utilities,Electricity and internet,720.00,Administration
+05/2024,Depreciation,Equipment depreciation,600.00,Finance
+2024-06,Salary,Monthly staff salaries,10000.00,Operations
+2024-06,Rent,Office and warehouse rent,2500.00,Administration
+2024-06,Marketing,Seasonal promotions,-2600.00,Sales
+2024-06,Utilities,Electricity and internet,780.00,Administration
+2024-06,Depreciation,Equipment depreciation,600.00,Finance
+July 2024,Salaries,Monthly staff salaries,10200.00,Operations
+July 2024,Rent,Office and warehouse rent,2500.00,Administration
+July 2024,Marketing,Summer sale campaigns,3000.00,Sales
+July 2024,Utilities ,Electricity and internet,810.00,Administration
+July 2024,Depreciation,Equipment depreciation,600.00,Finance
+08/2024,SALARIES,Monthly staff salaries,10200.00,Operations
+08/2024,Rent,Office and warehouse rent,2500.00,Administration
+08/2024,Marketing,Online advertising,2900.00,Sales
+08/2024,Utilities,Electricity and internet,760.00,Administration
+08/2024,Depreciation,Equipment depreciation,600.00,Finance
+2024-09,Salaries,Monthly staff salaries,10200.00,Operations
+2024-09,Rent,Office and warehouse rent,2500.00,Administration
+2024-09,MARKETING,Back to school campaign,2700.00,Sales
+2024-09,Utilities,Electricity and internet,690.00,Administration
+2024-09,Depreciation,Equipment depreciation,600.00,Finance
+October 2024,Salaries,Monthly staff salaries,10500.00,Operations
+October 2024,Rent,Office and warehouse rent,2500.00,Administration
+October 2024,Marketing,Pre-holiday promotions,3200.00,Sales
+October 2024,Utilities ,Electricity and internet,640.00,Administration
+October 2024,Depreciation,Equipment depreciation,600.00,Finance
+11/2024,Salary,Monthly staff salaries,10500.00,Operations
+11/2024,Rent,Office and warehouse rent,2500.00,Administration
+11/2024,Marketing,Black Friday campaigns,-3800.00,Sales
+11/2024,Utilities,Electricity and internet,610.00,Administration
+11/2024,Depreciation,Equipment depreciation,600.00,Finance
+2024-12,Salaries,Monthly staff salaries,10500.00,Operations
+2024-12,Rent,Office and warehouse rent,2500.00,Administration
+2024-12,MARKETING,Holiday season advertising,4500.00,Sales
+2024-12,Utilities,Electricity and internet,580.00,Administration
+2024-12,Depreciation,Equipment depreciation,600.00,Finance
+January 2025,Salaries,Monthly staff salaries,10000.00,Operations
+January 2025,Rent,Office and warehouse rent,2700.00,Administration
+January 2025,Marketing,New year campaigns,2000.00,Sales
+January 2025,Utilities ,Electricity and internet,680.00,Administration
+January 2025,Depreciation,Equipment depreciation,650.00,Finance
+02/2025,SALARIES,Monthly staff salaries,10000.00,Operations
+02/2025,Rent,Office and warehouse rent,2700.00,Administration
+02/2025,Marketing,Valentines day promotions,2300.00,Sales
+02/2025,Utilities,Electricity and internet,610.00,Administration
+02/2025,Depreciation,Equipment depreciation,650.00,Finance
+2025-03,Salaries,Monthly staff salaries,10300.00,Operations
+2025-03,Rent,Office and warehouse rent,2700.00,Administration
+2025-03,MARKETING,Spring sale campaigns,2600.00,Sales
+2025-03,Utilities,Electricity and internet,650.00,Administration
+2025-03,Depreciation,Equipment depreciation,650.00,Finance
+April 2025,Salary,Monthly staff salaries,10300.00,Operations
+April 2025,Rent,Office and warehouse rent,2700.00,Administration
+April 2025,Marketing,Digital ads,2100.00,Sales
+April 2025,Utilities ,Electricity and internet,620.00,Administration
+April 2025,Depreciation,Equipment depreciation,650.00,Finance
+05/2025,Salaries,Monthly staff salaries,10500.00,Operations
+05/2025,Rent,Office and warehouse rent,2700.00,Administration
+05/2025,Marketing,Influencer campaigns,3000.00,Sales
+05/2025,Utilities,Electricity and internet,750.00,Administration
+05/2025,Depreciation,Equipment depreciation,650.00,Finance
+2025-06,Salaries,Monthly staff salaries,10500.00,Operations
+2025-06,Rent,Office and warehouse rent,2700.00,Administration
+2025-06,MARKETING,Mid-year promotions,-2800.00,Sales
+2025-06,Utilities,Electricity and internet,810.00,Administration
+2025-06,Depreciation,Equipment depreciation,650.00,Finance
+July 2025,SALARIES,Monthly staff salaries,10800.00,Operations
+July 2025,Rent,Office and warehouse rent,2700.00,Administration
+July 2025,Marketing,Summer campaigns,3200.00,Sales
+July 2025,Utilities ,Electricity and internet,840.00,Administration
+July 2025,Depreciation,Equipment depreciation,650.00,Finance
+08/2025,Salaries,Monthly staff salaries,10800.00,Operations
+08/2025,Rent,Office and warehouse rent,2700.00,Administration
+08/2025,Marketing,Back to school ads,3100.00,Sales
+08/2025,Utilities,Electricity and internet,790.00,Administration
+08/2025,Depreciation,Equipment depreciation,650.00,Finance
+2025-09,Salary,Monthly staff salaries,10800.00,Operations
+2025-09,Rent,Office and warehouse rent,2700.00,Administration
+2025-09,Marketing,Seasonal campaigns,2900.00,Sales
+2025-09,Utilities,Electricity and internet,720.00,Administration
+2025-09,Depreciation,Equipment depreciation,650.00,Finance
+October 2025,Salaries,Monthly staff salaries,11000.00,Operations
+October 2025,Rent,Office and warehouse rent,2700.00,Administration
+October 2025,MARKETING,Pre-holiday push,3500.00,Sales
+October 2025,Utilities ,Electricity and internet,670.00,Administration
+October 2025,Depreciation,Equipment depreciation,650.00,Finance
+11/2025,Salaries,Monthly staff salaries,11000.00,Operations
+11/2025,Rent,Office and warehouse rent,2700.00,Administration
+11/2025,Marketing,Black Friday and Cyber Monday,N/A,Sales
+11/2025,Utilities,Electricity and internet,640.00,Administration
+11/2025,Depreciation,Equipment depreciation,650.00,Finance
+2025-12,SALARIES,Monthly staff salaries,11000.00,Operations
+2025-12,Rent,Office and warehouse rent,2700.00,Administration
+2025-12,Marketing,Holiday advertising,5000.00,Sales
+2025-12,Utilities,Electricity and internet,610.00,Administration
+2025-12,Depreciation,Equipment depreciation,650.00,Finance
+January 2026,Salaries,Monthly staff salaries,11500.00,Operations
+January 2026,Rent,Office and warehouse rent,2900.00,Administration
+January 2026,Marketing,New year push,2200.00,Sales
+January 2026,Utilities ,Electricity and internet,720.00,Administration
+January 2026,Depreciation,Equipment depreciation,700.00,Finance
+02/2026,Salary,Monthly staff salaries,11500.00,Operations
+02/2026,Rent,Office and warehouse rent,2900.00,Administration
+02/2026,MARKETING,Valentines promotions,2500.00,Sales
+02/2026,Utilities,Electricity and internet,650.00,Administration
+02/2026,Depreciation,Equipment depreciation,700.00,Finance
+2026-03,Salaries,Monthly staff salaries,11800.00,Operations
+2026-03,Rent,Office and warehouse rent,2900.00,Administration
+2026-03,Marketing,Spring sale push,2800.00,Sales
+2026-03,Utilities,Electricity and internet,680.00,Administration
+2026-03,Depreciation,Equipment depreciation,700.00,Finance
+April 2026,SALARIES,Monthly staff salaries,11800.00,Operations
+April 2026,Rent,Office and warehouse rent,2900.00,Administration
+April 2026,Marketing,Digital campaigns,2300.00,Sales
+April 2026,Utilities ,Electricity and internet,660.00,Administration
+April 2026,Depreciation,Equipment depreciation,700.00,Finance

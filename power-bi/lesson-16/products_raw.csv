@@ -1,0 +1,24 @@
+Product_ID,Product_Name,Category,Unit_Price,Cost_Price,Supplier,In_Stock,Discontinued
+1,Laptop,ELECTRONICS,$850.00,"552,50",TechWorld Ltd,Yes,No
+2,Smartphone,Electronics,$650.00,422.50,TechWorld Ltd,Yes,FALSE
+P003,Tablet,Electronics,$450.00,"292,50",TechWorld Ltd,Yes,No
+P004,Headphones,ELECTRONICS,$200.00,130.00,SoundPro Inc,Yes,No
+5,Smartwatch,electronics,$320.00,"208,00",TechWorld Ltd,Yes,FALSE
+P006,Winter Jacket,Clothing,$120.00,60.00,FashionHub,Yes,No
+7,Jeans,CLOTHING,$75.00,37.50,FashionHub,Yes,No
+P008,T-Shirt,Clothing,$35.00,17.50,FashionHub,Yes,FALSE
+P009,Summer Dress,Clothing,$95.00,"47,50",StyleCo,Yes,No
+10,Leather Bag,clothing,$220.00,110.00,StyleCo,No,No
+P011,Coffee Maker,Home & Garden,$89.99,"49,49",HomeBase,Yes,No
+P012,Blender,Home & Garden,$65.00,35.75,HomeBase,Yes,FALSE
+13,Vacuum Cleaner,HOME & GARDEN,$180.00,"99,00",HomeBase,Yes,No
+P014,Garden Tools Set,Home & Garden,$110.00,60.50,GreenThumb,Yes,No
+P015,Running Shoes,Sports,$110.00,60.50,SportMax,Yes,No
+16,Tennis Racket,SPORTS,$150.00,"82,50",SportMax,Yes,FALSE
+P017,Yoga Mat,Sports,$40.00,22.00,SportMax,No,No
+P018,Gym Bag,sports,$85.00,46.75,SportMax,Yes,No
+P019,Face Cream,Beauty,$45.00,20.25,BeautyPlus,Yes,No
+20,Shampoo,BEAUTY,$18.00,8.10,BeautyPlus,Yes,FALSE
+P021,Perfume,Beauty,$85.00,"38,25",BeautyPlus,Yes,No
+P022,Sunscreen,Beauty,$25.00,11.25,BeautyPlus,Yes,No
+P004,Headphones,ELECTRONICS,$200.00,130.00,SoundPro Inc,Yes,No
